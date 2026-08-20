@@ -1,0 +1,4 @@
+{
+  "name": "Market-Analysis-Bot",
+  "install": "pip install --user -r requirements.txt"
+}
